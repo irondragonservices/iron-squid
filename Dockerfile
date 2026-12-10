@@ -60,7 +60,7 @@ RUN mkdir -p /out/usr/sbin /out/tmp \
 # Distroless, matched to the Debian release squid was packaged for. squid is
 # copied out dynamically linked, so a mismatched glibc is a container that
 # exits before it logs anything.
-FROM gcr.io/distroless/base-debian13:nonroot@sha256:b829eafe301110cc1d4e506c54a34d3bec972934911e26c10cbd2900f85ab252
+FROM gcr.io/distroless/base-debian13:nonroot@sha256:90ec1ffea069bc956aefca8e868eaf22db7126950e25fc63913c07a5c518ec75
 
 LABEL org.opencontainers.image.source="https://github.com/irondragonservices/iron-squid"
 LABEL org.opencontainers.image.description="Hardened base image for running Squid"
