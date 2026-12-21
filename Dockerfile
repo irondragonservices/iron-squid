@@ -5,7 +5,7 @@
 # result out. It also referenced docker/squid.conf, which was never committed,
 # so the image could not build at all. The packaged binary is the same build
 # from the same maintainers, without the toolchain.
-FROM debian:13.8-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS build
+FROM debian:13.8-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS build
 
 # The version the image publishes under. Pinned, so an upgrade is a commit
 # rather than something that happens on the next rebuild.
